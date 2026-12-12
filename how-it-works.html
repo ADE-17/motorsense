@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#472e27">
+  <meta name="description" content="Explore MotorSense’s proposed patch placements, movement signals, and approach to a continuous motor diary for Parkinson’s research.">
+  <meta property="og:title" content="How it works — MotorSense">
+  <meta property="og:description" content="Explore MotorSense’s proposed patch placements, movement signals, and approach to a continuous motor diary for Parkinson’s research.">
+  <meta property="og:type" content="website">
+  <title>How it works — MotorSense</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="detail-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="index.html" aria-label="MotorSense home"><img src="assets/logo.png" alt="MotorSense" width="547" height="185"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true"><i></i><i></i></span></button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="index.html#vision">The problem</a>
+        <a href="how-it-works.html" aria-current="page">How it works</a>
+        <a href="index.html#team">Our team</a>
+        <a class="nav-contact" href="index.html#contact">Contact us</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="detail-hero container">
+      <a class="text-link" href="index.html#technology">Back to the overview</a>
+      <p class="eyebrow">How it works</p>
+      <h1>What the patches<br><span class="accent">measure.</span></h1>
+      <p>Each patch combines an accelerometer and a gyroscope to record movement and rotation. We’re studying how those recordings can help describe Parkinson’s motor symptoms across the day.</p>
+      <span class="stage-label">In development · Not yet clinically validated</span>
+    </section>
+
+    <section class="signal-section section container" id="placement" aria-labelledby="signals-title">
+      <div class="section-heading"><div><p class="eyebrow">Placement and signals</p><h2 id="signals-title">Different locations.<br><span class="accent">Different movement information.</span></h2></div><p>Placement determines the movement a sensor captures. Our concept uses the wrists, lower back, and ankles to study complementary aspects of motor function.</p></div>
+      <div class="signal-table-wrap" tabindex="0" role="region" aria-label="Patch placement and sensing information">
+        <table class="signal-table">
+          <caption class="sr-only">Proposed patch placements, recorded signals, and motor symptoms being studied</caption>
+          <thead><tr><th scope="col">Body location</th><th scope="col">What is recorded</th><th scope="col">What we aim to understand</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Wrists</th><td><span class="mobile-cell-label" aria-hidden="true">Recorded signals</span>Acceleration and rotation of the arms; movement rhythm, amplitude, and speed.</td><td><span class="mobile-cell-label" aria-hidden="true">Motor symptoms we study</span>Tremor, slowness of movement (bradykinesia), and involuntary movement (dyskinesia).</td></tr>
+            <tr><th scope="row">Lower back</th><td><span class="mobile-cell-label" aria-hidden="true">Recorded signals</span>Trunk acceleration and rotation during walking, turning, and changes in posture.</td><td><span class="mobile-cell-label" aria-hidden="true">Motor symptoms we study</span>Gait, turning, and balance-related movement.</td></tr>
+            <tr><th scope="row">Ankles</th><td><span class="mobile-cell-label" aria-hidden="true">Recorded signals</span>Lower-leg acceleration and rotation; stepping rhythm and interruptions to walking.</td><td><span class="mobile-cell-label" aria-hidden="true">Motor symptoms we study</span>Gait timing and possible freezing-of-gait episodes.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="context-note"><h3>Movement needs context.</h3><p>A sensor records motion, not a diagnosis. Everyday activities can resemble symptoms. We aim to combine signals across locations and compare them with clinical annotations to study symptom fluctuations and ON/OFF states.</p></div>
+    </section>
+
+    <section class="workflow-section" aria-labelledby="workflow-title"><div class="container section">
+      <p class="eyebrow">The planned system</p><h2 id="workflow-title">From wearing the patches<br>to reviewing a <span class="accent">motor diary.</span></h2>
+      <div class="workflow-grid">
+        <article><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="18" width="44" height="26" rx="13"/><rect x="15" y="23" width="30" height="16" rx="8"/></svg><h3>Wear</h3><p>Lightweight adhesive patches record movement at the wrists, lower back, and ankles. Comfort and everyday usability are part of the prototype design.</p></article>
+        <article><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="14" y="27" width="32" height="24" rx="5"/><path d="M24 18q6-6 12 0M18 12q12-12 24 0"/><circle cx="30" cy="39" r="3"/></svg><h3>Sync</h3><p>The planned system stores recordings locally and transfers them wirelessly to a bedside hub, reducing the need for the wearer to manage uploads.</p></article>
+        <article><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="13" y="8" width="34" height="44" rx="4"/><path d="M21 19h18M21 27h18M21 40l5-6 6 8 7-11"/></svg><h3>Review</h3><p>We aim to process recordings into a structured motor diary for clinicians and researchers, showing symptom fluctuations and possible ON/OFF patterns.</p></article>
+      </div>
+    </div></section>
+
+    <section class="diary-detail section container" id="diary" aria-labelledby="hauser-title">
+      <div><p class="eyebrow">Why a continuous diary?</p><h2 id="hauser-title">Less dependence on<br><span class="accent">remembering each change.</span></h2></div>
+      <div class="detail-prose"><p>The Hauser home diary asks people to classify their state at regular intervals: asleep, OFF, or ON—with or without dyskinesia. Some versions distinguish troublesome from non-troublesome dyskinesia.</p><p>It captures the person’s own experience, but completing it requires attention and interpretation. Short-lived fluctuations and differences in how symptoms are recognized can make the record less complete.</p><p>Our goal is to complement that account with continuous, objective movement recordings. Translating those signals into a reliable motor diary is the work we are developing and need to validate.</p><a class="text-link" href="https://pubmed.ncbi.nlm.nih.gov/35654835/" target="_blank" rel="noopener noreferrer">Read the PD home diary validation study<span class="sr-only"> (opens in a new tab)</span></a></div>
+    </section>
+
+    <section class="development-section section container" aria-labelledby="development-title">
+      <p class="eyebrow">Current stage</p><h2 id="development-title">From dataset analysis<br>to <span class="accent">prototype testing.</span></h2>
+      <p class="development-intro">We have analysed public Parkinson’s movement datasets, including DAPHNET and COPS. Our next steps are patch prototyping, usability testing, and clinical validation of the proposed symptom measures.</p>
+      <details class="research-sources"><summary>Research behind the approach <span aria-hidden="true">+</span></summary><ul>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/35654835/" target="_blank" rel="noopener noreferrer">Validation of the PD home diary for assessment of motor fluctuations</a> — patient diary reporting and its limitations.</li>
+        <li><a href="https://archive.ics.uci.edu/dataset/245/daphnet+freezing+of+gait" target="_blank" rel="noopener noreferrer">DAPHNET Freezing of Gait dataset</a> — leg and trunk acceleration recordings with freezing annotations.</li>
+        <li><a href="https://www.nature.com/articles/s41531-025-01056-2" target="_blank" rel="noopener noreferrer">Real-life monitoring of tremor with a wrist-worn gyroscope</a> — an example of research linking movement signals to a motor symptom.</li>
+      </ul><p>These are background research sources, not validation of MotorSense hardware or algorithms.</p></details>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">Contact</p><h2 id="contact-title">Get in touch.</h2></div>
+        <div class="contact-details"><p>Questions about MotorSense or our research? We’d love to hear from you.</p><a class="contact-email" href="mailto:contact.motorsense@gmail.com">contact.motorsense@gmail.com</a><button class="copy-email" type="button">Copy email address</button><span id="copy-status" role="status"></span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer container">
+    <a class="brand footer-brand" href="index.html" aria-label="MotorSense home"><img src="assets/logo.png" alt="MotorSense" width="547" height="185" loading="lazy"></a>
+    <a class="footer-link" href="how-it-works.html">How it works</a>
+    <div><span>© <span id="year">2026</span> MotorSense</span><span>Technology in development.</span></div>
+  </footer>
+</body>
+</html>

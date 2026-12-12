@@ -1,6 +1,6 @@
 # MotorSense website
 
-A responsive, single-page startup website. Plain HTML, CSS, and JavaScript; no build step, server application, analytics, or external runtime dependencies.
+A static startup website with a concise homepage and a separate technology page. Plain HTML, CSS, and JavaScript; no build step, analytics, or runtime dependencies.
 
 ## Review locally
 
@@ -11,39 +11,34 @@ cd /home/adipa/motorsense/website
 /usr/bin/python3 -m http.server 8000
 ```
 
-Then visit http://localhost:8000. If working on a remote machine, forward port 8000 to your computer first. Directly opening the HTML file also works; the copy-email button falls back to selecting the address if clipboard access is unavailable.
+Visit http://localhost:8000. Forward port 8000 if working on a remote machine. The email copy button selects the address when clipboard access is unavailable.
 
-## Publish on GitHub Pages
+## GitHub Pages
 
-1. Create a GitHub repository and upload the **contents of this website folder** to its root, including `assets/` and `.nojekyll`.
-2. In the repository, open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select your default branch and **/ (root)**, then save.
-4. GitHub will show the published URL after deployment finishes.
+Repository: https://github.com/ADE-17/motorsense
 
-All asset paths are relative, so this works at either `username.github.io` or `username.github.io/repository-name/`. No custom domain is required. Repository: https://github.com/ADE-17/motorsense. Pushing source code and enabling GitHub Pages are separate steps.
+In **Settings → Pages**, choose **Deploy from a branch → main → / (root)**. All asset and page links are relative, including the link to `how-it-works.html`, so repository subdirectory hosting is supported. No custom domain or build process is needed.
 
-## Before launch
+## Content and editing
 
-- Replace the four founder names, areas of expertise, education/background, and portrait placeholders in `index.html`.
-- Review the public-facing copy and development-stage wording. Product specifications from the early deck are intentionally not presented as validated capabilities.
-- Confirm the supplied address, `contact.motorsense@gmail.com`. Contact links open an email draft; there is no form backend or mailing-list database.
-- The generated body illustration and daily movement chart are illustrative concepts, not clinical output. Patch placement is exploratory.
+- `index.html`: motor-symptom overview, Mikrolegat acknowledgment, qualitative Hauser diary visualization, one solution overview, founder profiles, and contact.
+- `how-it-works.html`: proposed patch placements, recorded signals, motor-symptom research targets, system workflow, diary context, and development stage.
+- `styles.css`: shared warm palette, responsive layouts, and restrained transitions.
+- `script.js`: mobile navigation, optional product-animation controls, email copying, and section reveals. Founder profiles use native `details` elements and work without JavaScript.
+- `ASSET_NOTES.md`: illustration provenance and prompts; source of founder portraits.
 
-## Edit the site
+The body placement illustration is static. Patches are rendered directly on the figure; there are no sensing selectors or clickable body locations. The diary visualization is a simplified illustration of the reporting task, not patient data or a depiction of measured MotorSense performance.
 
-- `index.html`: content, section structure, founder placeholders, email links, source citations, and SVG illustrations.
-- `styles.css`: responsive layout, colors, fonts, and spacing.
-- `script.js`: mobile menu, sensing selectors, animation controls, and email copy behavior. Update the address here too if it changes.
-- `assets/`: logo and care photograph extracted from the supplied PDF presentation; original rotating patch GIF; still patch frame; generated body sculpture; locally hosted Manrope font and license. See `ASSET_NOTES.md` for the body illustration prompt and provenance.
+## Source material
 
-The grayscale MotorSense logo is from the supplied “MotorSense in brief” PDF deck and is tinted warm brown with CSS. The supplied PPTX contained research notes and reference imagery rather than the logo. The original documents are untouched.
+Founder names, roles, qualifications, portraits, proposed patch locations, and development context come from the supplied `PITCH MotorSense.pdf`, particularly pages 3–7. The full pitch deck is not published with the website. Employment experience is described as founder background, not as a MotorSense partnership or endorsement.
 
-## Evidence
+The founder confirmed receipt of a Mikrolegat grant. The acknowledgment links to the [official programme](https://mikrolegat.ffefonden.dk/english/); it does not invent an award amount or date or imply clinical validation.
 
-The problem section links directly to the [WHO Parkinson disease fact sheet](https://www.who.int/news-room/fact-sheets/detail/parkinson-disease) for the explicitly dated 2019 prevalence estimate and reported 25-year increase, and the [2022 VALIDATE-PD study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9163037/) for 30-minute diary intervals.
+Research links on the detail page provide context for diary reporting, wearable tremor monitoring, and the DAPHNET dataset. Product capabilities are described as development aims. Battery life, waterproofing, clinical accuracy, regulatory status, and named institutional partnerships are not asserted as established facts.
 
-Accessibility includes semantic landmarks, a skip link, visible keyboard focus, keyboard-operable selectors, mobile menu state, a patch animation pause control, and a static image for reduced-motion preferences. Core content and contact links remain available without JavaScript.
+## Contact and accessibility
 
-## Motion
+Contact links open an email draft to `contact.motorsense@gmail.com`; there is no form backend or mailing-list database. The copy button reads the displayed email address, so changing the email link and text updates both behaviors.
 
-Section reveals, navigation, and sensing-detail changes use restrained transitions. Reduced-motion preferences disable these effects and show a static patch. The illustration remains interactive with keyboard-accessible buttons.
+Semantic landmarks, visible keyboard focus, a skip link, native founder disclosures, an accessible scrollable signal table, a mobile menu, and a product-animation pause control support navigation. Reduced-motion preferences disable reveals and transitions and show a static product image. Content, founder backgrounds, and email links remain accessible without JavaScript.
